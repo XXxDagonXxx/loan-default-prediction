@@ -1,0 +1,15 @@
+artifact_uri: file:///home/dhruv/Documents/ml%20ai%20projects/loan-default-prediction/src/mlruns/968413606919165144/53546d82aa29498c91b87c99fe819681/artifacts
+end_time: 1771308919394
+entry_point_name: ''
+experiment_id: '968413606919165144'
+lifecycle_stage: active
+run_id: 53546d82aa29498c91b87c99fe819681
+run_name: trusting-smelt-600
+run_uuid: 53546d82aa29498c91b87c99fe819681
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771308917209
+status: 3
+tags: []
+user_id: dhruv

@@ -1,0 +1,15 @@
+artifact_uri: file:///home/dhruv/Documents/ml%20ai%20projects/loan-default-prediction/src/mlruns/968413606919165144/c9f2215b71354e21bab5896b9c31250e/artifacts
+end_time: 1771308001870
+entry_point_name: ''
+experiment_id: '968413606919165144'
+lifecycle_stage: active
+run_id: c9f2215b71354e21bab5896b9c31250e
+run_name: illustrious-cow-783
+run_uuid: c9f2215b71354e21bab5896b9c31250e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771307998369
+status: 3
+tags: []
+user_id: dhruv

@@ -1,0 +1,15 @@
+artifact_uri: file:///home/dhruv/Documents/ml%20ai%20projects/loan-default-prediction/src/mlruns/968413606919165144/62f57af0fed240feab37a0cfcc348515/artifacts
+end_time: 1771312502879
+entry_point_name: ''
+experiment_id: '968413606919165144'
+lifecycle_stage: active
+run_id: 62f57af0fed240feab37a0cfcc348515
+run_name: marvelous-snipe-183
+run_uuid: 62f57af0fed240feab37a0cfcc348515
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771312500335
+status: 3
+tags: []
+user_id: dhruv
